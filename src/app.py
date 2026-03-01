@@ -6,6 +6,7 @@ Run with: streamlit run src/app.py
 """
 
 import streamlit as st
+from rag import generate_answer
 
 
 # ──────────────────────────────────────────────
@@ -70,8 +71,7 @@ def get_bot_response(query: str, top_k: int) -> tuple[str, list[str]]:
         sources = [doc.metadata["source"] for doc in result["source_documents"]]
         return answer, sources
     """
-    answer = "⚠️ RAG pipeline not yet implemented. Connect your chain in `get_bot_response()`!"
-    sources = []
+    answer, sources = generate_answer(query, top_k=top_k)
     return answer, sources
 
 

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Chroma vector DB
+chroma_db/
+
+# Streamlit
+.streamlit/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
