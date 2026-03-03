@@ -1,0 +1,42 @@
+[
+ {
+  "question": "What is the duration of the standard vehicle warranty?",
+  "expected_keywords": ["2 years", "unlimited mileage"]
+ },
+ {
+  "question": "How often should engine oil be changed?",
+  "expected_keywords": ["15,000 km", "12 months"]
+ },
+ {
+  "question": "What is covered under the electric vehicle battery warranty?",
+  "expected_keywords": ["8 years", "160,000 km", "70%"]
+ },
+ {
+  "question": "What are the steps in the vehicle ordering process?",
+  "expected_keywords": ["Configuration", "Dealer Consultation", "Order Placement", "Production"]
+ },
+ {
+  "question": "How long does production typically take?",
+  "expected_keywords": ["6-10 weeks"]
+ },
+ {
+  "question": "What charging power is available for DC fast charging?",
+  "expected_keywords": ["200 kW"]
+ },
+ {
+  "question": "Does the company offer lifetime free repairs?",
+  "expected_keywords": ["sorry", "no"]
+ },
+ {
+  "question": "What are the standard service intervals for brake fluid?",
+  "expected_keywords": ["2 years"]
+ },
+ {
+  "question": "How many paint colors are available for exterior configuration?",
+  "expected_keywords": ["15", "over 15"]
+ },
+ {
+  "question": "What is the duration of the paintwork warranty?",
+  "expected_keywords": ["3 years"]
+ }
+]

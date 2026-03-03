@@ -1,0 +1,202 @@
+[
+ {
+  "question": "What is the duration of the standard vehicle warranty?",
+  "expected_keywords": ["2 years", "unlimited mileage"]
+ },
+ {
+  "question": "How often should engine oil be changed?",
+  "expected_keywords": ["15,000 km", "12 months"]
+ },
+ {
+  "question": "What is covered under the electric vehicle battery warranty?",
+  "expected_keywords": ["8 years", "160,000 km", "70%"]
+ },
+ {
+  "question": "What are the steps in the vehicle ordering process?",
+  "expected_keywords": ["Configuration", "Dealer Consultation", "Order Placement", "Production"]
+ },
+ {
+  "question": "How long does production typically take?",
+  "expected_keywords": ["6-10 weeks"]
+ },
+ {
+  "question": "What charging power is available for DC fast charging?",
+  "expected_keywords": ["200 kW"]
+ },
+ {
+  "question": "Does the company offer lifetime free repairs?",
+  "expected_keywords": ["sorry", "no"]
+ },
+ {
+  "question": "What are the standard service intervals for brake fluid?",
+  "expected_keywords": ["2 years"]
+ },
+ {
+  "question": "How many paint colors are available for exterior configuration?",
+  "expected_keywords": ["15", "over 15"]
+ },
+ {
+  "question": "What is the duration of the paintwork warranty?",
+  "expected_keywords": ["3 years"]
+ },
+ {
+  "question": "What alloy wheel sizes are offered?",
+  "expected_keywords": ["17", "21", "17 to 21"]
+ },
+ {
+  "question": "What upholstery options are available for interiors?",
+  "expected_keywords": ["fabric", "leather", "synthetic leather"]
+ },
+ {
+  "question": "What is the corrosion warranty duration?",
+  "expected_keywords": ["12 years"]
+ },
+ {
+  "question": "What technology packages are mentioned?",
+  "expected_keywords": ["Digital cockpit", "Head-Up Display", "Parking assistant"]
+ },
+ {
+  "question": "How often is comprehensive vehicle inspection required?",
+  "expected_keywords": ["30,000 km", "24 months"]
+ },
+ {
+  "question": "What is the deposit typically required for order placement?",
+  "expected_keywords": ["10%"]
+ },
+ {
+  "question": "What are the ranges for electric vehicles WLTP?",
+  "expected_keywords": ["400 km", "630 km"]
+ },
+ {
+  "question": "When can configuration changes be made in the ordering process?",
+  "expected_keywords": ["until production"]
+ },
+ {
+  "question": "What pre-paid maintenance packages are available?",
+  "expected_keywords": ["3 years", "4 years", "5 years"]
+ },
+ {
+  "question": "What exclusions apply to the standard warranty?",
+  "expected_keywords": ["wear", "brake pads", "tires"]
+ },
+ {
+  "question": "What configuration options are available for the vehicle exterior?",
+  "expected_keywords": ["paint colors", "alloy wheels", "exterior trim"]
+ },
+ {
+  "question": "What interior customization options can customers choose?",
+  "expected_keywords": ["upholstery", "interior trim", "ambient lighting"]
+ },
+ {
+  "question": "Which upholstery materials are offered for the seats?",
+  "expected_keywords": ["fabric", "synthetic leather", "genuine leather", "premium leather"]
+ },
+ {
+  "question": "What trim finishes are available for the interior?",
+  "expected_keywords": ["wood", "aluminum", "carbon fiber"]
+ },
+ {
+  "question": "Can customers save and share their vehicle configuration online?",
+  "expected_keywords": ["save", "share", "configuration code"]
+ },
+ {
+  "question": "Is it possible to send a completed configuration directly to a dealer?",
+  "expected_keywords": ["send", "dealer", "personalized offer"]
+ },
+ {
+  "question": "Until when can configuration changes be made before delivery?",
+  "expected_keywords": ["until", "enters production"]
+ },
+ {
+  "question": "What technology features are included in the digital cockpit package?",
+  "expected_keywords": ["digital cockpit", "navigation system"]
+ },
+ {
+  "question": "What driver assistance features are included in the parking assistant package?",
+  "expected_keywords": ["parking assistant", "surround-view cameras"]
+ },
+ {
+  "question": "Can customers use their smartphone as a digital car key?",
+  "expected_keywords": ["digital car key", "smartphones", "compatible"]
+ },
+ {
+  "question": "How does the Condition Based Service system determine service intervals?",
+  "expected_keywords": ["monitors key components", "driving conditions", "calculates individual service intervals"]
+ },
+ {
+  "question": "How often should the cabin air filter be replaced?",
+  "expected_keywords": ["20,000 km", "annually", "12 months"]
+ },
+ {
+  "question": "What is the recommended replacement interval for spark plugs on gasoline engines?",
+  "expected_keywords": ["60,000 km"]
+ },
+ {
+  "question": "How frequently should the air filter be changed?",
+  "expected_keywords": ["40,000 km"]
+ },
+ {
+  "question": "How often should a comprehensive vehicle inspection be carried out?",
+  "expected_keywords": ["30,000 km", "24 months"]
+ },
+ {
+  "question": "What maintenance items are specific to electric vehicles compared to combustion vehicles?",
+  "expected_keywords": ["no engine oil changes", "battery health check", "annual vehicle check"]
+ },
+ {
+  "question": "How are customers informed when a service is due?",
+  "expected_keywords": ["infotainment system", "mobile app", "notifications"]
+ },
+ {
+  "question": "What pre-paid maintenance durations are available?",
+  "expected_keywords": ["3 years", "4 years", "5 years"]
+ },
+ {
+  "question": "What types of defects are covered by the standard vehicle warranty?",
+  "expected_keywords": ["manufacturing defects", "materials", "workmanship"]
+ },
+ {
+  "question": "Which items are excluded from standard warranty coverage?",
+  "expected_keywords": ["normal wear", "brake pads", "tires", "wiper blades", "bulbs"]
+ },
+ {
+  "question": "What does the corrosion warranty cover?",
+  "expected_keywords": ["perforation corrosion", "rust-through", "inside out"]
+ },
+ {
+  "question": "What is required to maintain the corrosion warranty validity?",
+  "expected_keywords": ["regular inspection", "authorized service partners"]
+ },
+ {
+  "question": "When must an extended warranty be purchased?",
+  "expected_keywords": ["before", "standard warranty expires"]
+ },
+ {
+  "question": "How many additional years can be added with extended warranty options?",
+  "expected_keywords": ["1 additional year", "2 additional years"]
+ },
+ {
+  "question": "Through whom must all warranty claims be processed?",
+  "expected_keywords": ["authorized service partners"]
+ },
+ {
+  "question": "What options are available for financing the vehicle purchase?",
+  "expected_keywords": ["financing", "balloon financing", "leasing"]
+ },
+ {
+  "question": "What is balloon financing with guaranteed future value?",
+  "expected_keywords": ["balloon", "guaranteed future value", "final payment"]
+ },
+ {
+  "question": "What charging options are available for home charging?",
+  "expected_keywords": ["Wallbox", "11 kW", "22 kW", "AC"]
+ },
+ {
+  "question": "Approximately how long does it take to charge an electric vehicle from 10 to 80 percent at a fast charger?",
+  "expected_keywords": ["30 minutes", "35 minutes", "10-80%"]
+ },
+ {
+  "question": "What types of charging tariffs are offered for public charging?",
+  "expected_keywords": ["pay-per-use", "monthly subscription", "reduced rates"]
+ }
+]
